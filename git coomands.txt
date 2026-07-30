@@ -1,0 +1,31 @@
+git config --global user.name "your name to link "
+
+// ya aik br hi global cnncet krwa ra ha ta k br br na krna pery 
+
+
+git confg --global user.email "your same email u enter in github"
+
+git config --list // this is for check connection build or not?
+
+
+git init// to add git in our project 
+
+git add . // ya add . islia jitni b project files sb ko track kry ga or changes save kra agr kisi aik file ma krna hu to . ki jga file name
+
+
+git comit -m "your message" //  store final code in local repo 
+
+
+git branch -M main// this is to change tha name of repository 
+
+git remote add origin  " url of repository where to send "// without colon add the url 
+
+
+git push -u origin "branch name "
+
+
+
+
+
+
+
